@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10070c">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <title>Euforia Guadalajara · Pub, discoteca y cócteles en Guadalajara</title>
+  <meta name="description" content="Pub y discoteca en Guadalajara. Copas, cócteles, música y reservados. El sitio donde la noche pasa rápido. 4.1★ en Google con 50 reseñas. Reserva mesa por WhatsApp.">
+  <meta name="keywords" content="pub guadalajara, discoteca guadalajara, copas guadalajara, euforia guadalajara, cócteles guadalajara, donde salir guadalajara, reservados guadalajara">
+  <link rel="canonical" href="https://nulixwebsites.github.io/euforia-guadalajara/">
+
+  <!-- Open Graph (cubre WhatsApp, Facebook, LinkedIn y Twitter por fallback) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Euforia Guadalajara">
+  <meta property="og:title" content="Euforia Guadalajara · Pub, discoteca y cócteles">
+  <meta property="og:description" content="Copas, música y reservados en Guadalajara. El sitio donde la noche pasa rápido. 4.1★ Google.">
+  <meta property="og:url" content="https://nulixwebsites.github.io/euforia-guadalajara/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=1200&auto=format&fit=crop&q=80">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Inline SVG favicon — copa estilizada -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2310070c'/%3E%3Cpath d='M9 8 L23 8 L20 16 Q16 20 12 16 Z' fill='%23d4a574'/%3E%3Crect x='15' y='17' width='2' height='6' fill='%23d4a574'/%3E%3Crect x='11' y='23' width='10' height='1.5' fill='%23d4a574'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23d4a574'/%3E%3Cpath d='M9 8 L23 8 L20 16 Q16 20 12 16 Z' fill='%2310070c'/%3E%3Crect x='15' y='17' width='2' height='6' fill='%2310070c'/%3E%3Crect x='11' y='23' width='10' height='1.5' fill='%2310070c'/%3E%3C/svg%3E">
+
+  <!-- NightClub structured data — local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NightClub",
+    "name": "Euforia Guadalajara",
+    "image": "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=1200&auto=format&fit=crop&q=80",
+    "url": "https://nulixwebsites.github.io/euforia-guadalajara/",
+    "telephone": "+34642398876",
+    "acceptsReservations": true,
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Guadalajara",
+      "addressRegion": "Guadalajara",
+      "postalCode": "19002",
+      "addressCountry": "ES"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 40.625989,
+      "longitude": -3.1663619
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.1",
+      "reviewCount": "50",
+      "bestRating": "5"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Guadalajara" },
+      { "@type": "AdministrativeArea", "name": "Corredor del Henares" }
+    ],
+    "sameAs": ["https://www.google.com/maps/place/Euforia+Guadalajara/data=!4m7!3m6!1s0xd43ab1d4fec63a7:0x90ba4e9d88abf895!8m2!3d40.625989!4d-3.1663619"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter','sans-serif'], serif: ['Fraunces','serif'] },
+          colors: {
+            ink:    { DEFAULT:'#10070c', 800:'#180b11', 700:'#221219' },
+            copper: { DEFAULT:'#d4a574', light:'#ecc99b', dark:'#a87a4a', pale:'#f5ebd6' },
+            wine:   { DEFAULT:'#7a1f2b', dark:'#4d1219' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-padding-top: 5rem; }
+    body { background:#10070c; color:#f0e5d3; -webkit-font-smoothing:antialiased; }
+    .img-cover { object-fit:cover; width:100%; height:100%; }
+    .sticky-wa {
+      position:fixed; bottom:24px; right:24px; z-index:999;
+      background:#25d366; border-radius:50%; width:56px; height:56px;
+      display:flex; align-items:center; justify-content:center;
+      box-shadow:0 4px 20px rgba(37,211,102,.45); transition:transform .2s;
+    }
+    .sticky-wa:hover, .sticky-wa:focus-visible { transform:scale(1.1); outline:none; }
+    .copper-rule { height:1px; background:linear-gradient(90deg,transparent,#d4a574,transparent); }
+    :focus-visible { outline:2px solid #d4a574; outline-offset:3px; border-radius:2px; }
+    ::selection { background:#d4a574; color:#10070c; }
+    .grain {
+      background-image:
+        radial-gradient(rgba(212,165,116,.04) 1px, transparent 1px),
+        radial-gradient(rgba(212,165,116,.03) 1px, transparent 1px);
+      background-size: 3px 3px, 7px 7px;
+      background-position: 0 0, 1px 2px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .sticky-wa { transition: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="https://wa.me/34642398876?text=Hola%2C%20quer%C3%ADa%20reservar%20mesa%2Freservado%20en%20Euforia" target="_blank" rel="noopener" class="sticky-wa" aria-label="Reservar por WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.563 4.14 1.542 5.873L0 24l6.302-1.518A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-5.032-1.388l-.36-.214-3.742.9.948-3.643-.235-.374A9.777 9.777 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z"/></svg>
+  </a>
+
+  <!-- Nav -->
+  <nav class="fixed w-full z-40 bg-ink/85 backdrop-blur-md border-b border-copper/15">
+    <div class="max-w-5xl mx-auto px-5 sm:px-6 flex items-center justify-between h-14 sm:h-16">
+      <a href="#" class="font-serif text-lg sm:text-xl text-copper-light tracking-tight italic" aria-label="Euforia Guadalajara, inicio">Euforia</a>
+      <div class="hidden md:flex gap-10 text-xs tracking-[.18em] text-copper-pale/60 uppercase">
+        <a href="#oferta"    class="hover:text-copper transition-colors">La noche</a>
+        <a href="#ambiente"  class="hover:text-copper transition-colors">Ambiente</a>
+        <a href="#visita"    class="hover:text-copper transition-colors">Visítanos</a>
+      </div>
+      <a href="https://wa.me/34642398876?text=Hola%2C%20quer%C3%ADa%20reservar%20mesa%2Freservado%20en%20Euforia" target="_blank" rel="noopener"
+         class="hidden md:inline-block border border-copper text-copper text-xs font-medium px-6 py-2 uppercase tracking-wider hover:bg-copper hover:text-ink transition-colors">
+        Reservar mesa / reservado
+      </a>
+      <button id="menu-toggle" class="md:hidden text-copper p-2 -mr-2" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-copper/15 bg-ink/95 backdrop-blur-md">
+      <div class="px-5 py-4 space-y-3 text-sm tracking-[.15em] text-copper-pale uppercase">
+        <a href="#oferta"   class="block py-2 hover:text-copper transition-colors">La noche</a>
+        <a href="#ambiente" class="block py-2 hover:text-copper transition-colors">Ambiente</a>
+        <a href="#visita"   class="block py-2 hover:text-copper transition-colors">Visítanos</a>
+        <a href="https://wa.me/34642398876?text=Hola%2C%20quer%C3%ADa%20reservar%20mesa%2Freservado%20en%20Euforia" target="_blank" rel="noopener"
+           class="block mt-2 text-center bg-copper text-ink font-semibold py-3 normal-case tracking-wider">Reservar mesa / reservado</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="relative min-h-[88svh] sm:min-h-[600px] sm:h-screen flex items-end overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=1600&auto=format&fit=crop&q=80"
+         alt="Barra de pub con botellas iluminadas" class="absolute inset-0 img-cover" fetchpriority="high">
+    <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/80 to-ink/10"></div>
+    <div class="absolute inset-0 grain mix-blend-overlay opacity-50"></div>
+    <div class="relative z-10 w-full max-w-5xl mx-auto px-5 sm:px-6 pb-10 sm:pb-16 md:pb-24 pt-24">
+      <p class="text-[10px] sm:text-xs tracking-[.3em] text-copper uppercase mb-3">Guadalajara · Pub · Discoteca</p>
+      <h1 class="font-serif text-[3rem] leading-[.95] sm:text-6xl md:text-8xl text-copper-pale font-medium mb-4 italic">
+        Empieza<br>la noche.
+      </h1>
+      <p class="text-copper-pale/80 text-sm sm:text-base max-w-md mb-8 leading-relaxed">Copas, música y mesa propia. El sitio donde la noche pasa rápido — en el centro de Guadalajara.</p>
+      <div class="flex flex-col sm:flex-row sm:flex-wrap gap-3">
+        <a href="https://wa.me/34642398876?text=Hola%2C%20quer%C3%ADa%20reservar%20mesa%2Freservado%20en%20Euforia" target="_blank" rel="noopener" class="text-center bg-copper text-ink font-semibold px-8 py-3.5 uppercase text-sm tracking-wider hover:bg-copper-light transition-colors">Reservar por WhatsApp</a>
+        <a href="tel:+34642398876" class="text-center border border-copper-pale/30 text-copper-pale px-8 py-3.5 uppercase text-sm tracking-wider hover:border-copper/60 transition-colors">Llamar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REPUTACIÓN -->
+  <div class="copper-rule"></div>
+  <section class="py-8 sm:py-10 px-5 sm:px-6 bg-ink-800" aria-label="Reputación en Google">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-5">
+        <div class="text-center">
+          <p class="font-serif text-5xl text-copper font-medium">4.1</p>
+          <p class="text-xs text-copper-pale/50 uppercase tracking-widest mt-1">Google</p>
+        </div>
+        <div class="w-px h-12 bg-copper/20"></div>
+        <div>
+          <p class="text-copper-pale font-medium">50 reseñas verificadas</p>
+          <p class="text-xs text-copper-pale/60 mt-0.5">Clientes que vuelven en Guadalajara</p>
+        </div>
+      </div>
+      <a href="https://www.google.com/maps/place/Euforia+Guadalajara/data=!4m7!3m6!1s0xd43ab1d4fec63a7:0x90ba4e9d88abf895!8m2!3d40.625989!4d-3.1663619" target="_blank" rel="noopener"
+         class="text-sm text-copper-pale/70 italic underline decoration-copper/40 underline-offset-4 hover:text-copper transition-colors text-center sm:text-right">
+        Leer reseñas en Google →
+      </a>
+    </div>
+  </section>
+  <div class="copper-rule"></div>
+
+  <!-- LO QUE OFRECEMOS -->
+  <section id="oferta" class="py-16 sm:py-20 md:py-24 px-5 sm:px-6 max-w-5xl mx-auto scroll-mt-20">
+    <div class="mb-10 sm:mb-14 md:mb-16">
+      <p class="text-xs tracking-[.3em] text-copper uppercase mb-3">Esto es Euforia</p>
+      <h2 class="font-serif text-4xl sm:text-5xl text-copper-pale italic">La noche</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-copper/15">
+      <div class="bg-ink p-6 sm:p-8">
+        <h3 class="font-serif text-xl text-copper mb-2">Copas y cócteles</h3>
+        <p class="text-sm text-copper-pale/70 leading-relaxed">Clásicos bien hechos, signature de la casa y gin tonics como deben servirse. Carta sin pretensiones, mano larga, hielo abundante.</p>
+      </div>
+      <div class="bg-ink p-6 sm:p-8">
+        <h3 class="font-serif text-xl text-copper mb-2">Música</h3>
+        <p class="text-sm text-copper-pale/70 leading-relaxed">Sesiones según la noche. Lo que pinche pega con la gente que entra. Volumen alto pero se puede hablar en la barra.</p>
+      </div>
+      <div class="bg-ink p-6 sm:p-8">
+        <h3 class="font-serif text-xl text-copper mb-2">Reservados privados</h3>
+        <p class="text-sm text-copper-pale/70 leading-relaxed">Mesa con servicio para tu grupo. Mejor sitio, sin esperas en barra, atención directa. Reserva por WhatsApp con antelación.</p>
+      </div>
+      <div class="bg-ink p-6 sm:p-8">
+        <h3 class="font-serif text-xl text-copper mb-2">Eventos y celebraciones</h3>
+        <p class="text-sm text-copper-pale/70 leading-relaxed">Cumpleaños, despedidas, fiestas privadas. Te montamos la noche a medida: aforo, música, botellas, decoración si quieres.</p>
+      </div>
+      <div class="bg-ink p-6 sm:p-8 md:col-span-2">
+        <h3 class="font-serif text-xl text-copper mb-2">Botella en mesa</h3>
+        <p class="text-sm text-copper-pale/70 leading-relaxed">Para grupos que quieren ir tranquilos. Botellas premium, refrescos y servicio en tu reservado durante toda la noche. Escríbenos para presupuesto.</p>
+      </div>
+    </div>
+    <p class="text-xs text-copper-pale/40 mt-5 italic">La programación varía según noche y temporada. Mejor consultar por WhatsApp antes de venir en grupo.</p>
+  </section>
+
+  <!-- IMAGEN INTERMEDIA -->
+  <section class="relative h-56 sm:h-64 md:h-80 overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=1600&auto=format&fit=crop&q=80"
+         alt="Cócteles servidos con ambiente nocturno" class="absolute inset-0 img-cover" loading="lazy">
+    <div class="absolute inset-0 bg-ink/70"></div>
+    <div class="relative z-10 h-full flex items-center justify-center text-center px-5 sm:px-6">
+      <div>
+        <p class="font-serif text-2xl sm:text-3xl md:text-5xl text-copper-pale italic mb-3">Tu sitio cuando el resto cierra</p>
+        <p class="text-sm sm:text-base text-copper-pale/70 max-w-lg mx-auto">Música, copas y la gente correcta. La noche se queda aquí.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AMBIENTE / SOBRE NOSOTROS -->
+  <section id="ambiente" class="py-16 sm:py-20 md:py-24 px-5 sm:px-6 bg-ink-800 scroll-mt-20">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-10 sm:mb-14 md:mb-16">
+        <p class="text-xs tracking-[.3em] text-copper uppercase mb-3">Sobre Euforia</p>
+        <h2 class="font-serif text-4xl sm:text-5xl text-copper-pale italic">La noche, en serio</h2>
+      </div>
+      <div class="grid sm:grid-cols-3 gap-8">
+        <div class="border-t border-copper/30 pt-6">
+          <p class="font-serif text-5xl sm:text-6xl text-copper/25 font-bold leading-none mb-4">01</p>
+          <h3 class="text-copper-pale font-semibold mb-2">Copas como Dios manda</h3>
+          <p class="text-sm text-copper-pale/70 leading-relaxed">Mano larga, hielo bueno, marcas que se reconocen. Si pides un gin tonic, no llega un mezclado de garrafón con limón mustio.</p>
+        </div>
+        <div class="border-t border-copper/30 pt-6">
+          <p class="font-serif text-5xl sm:text-6xl text-copper/25 font-bold leading-none mb-4">02</p>
+          <h3 class="text-copper-pale font-semibold mb-2">Música que pega</h3>
+          <p class="text-sm text-copper-pale/70 leading-relaxed">Sesiones cuidadas según la noche. Volumen suficiente para bailar, pero también puedes hablar en barra sin gritarle al de al lado.</p>
+        </div>
+        <div class="border-t border-copper/30 pt-6">
+          <p class="font-serif text-5xl sm:text-6xl text-copper/25 font-bold leading-none mb-4">03</p>
+          <h3 class="text-copper-pale font-semibold mb-2">Reservado fácil</h3>
+          <p class="text-sm text-copper-pale/70 leading-relaxed">Reservas mesa por WhatsApp en dos mensajes. Llegas, tu sitio te espera. Sin colas, sin esperas en barra.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISÍTANOS -->
+  <section id="visita" class="py-16 sm:py-20 md:py-24 px-5 sm:px-6 scroll-mt-20">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-10 sm:mb-12">
+        <p class="text-xs tracking-[.3em] text-copper uppercase mb-3">Dónde estamos</p>
+        <h2 class="font-serif text-4xl sm:text-5xl text-copper-pale italic">Visítanos</h2>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8 sm:gap-12 items-start">
+        <div class="space-y-6 sm:space-y-8">
+          <div>
+            <p class="text-xs text-copper-pale/50 uppercase tracking-widest mb-2">Dónde</p>
+            <p class="text-copper-pale text-lg">Guadalajara</p>
+            <p class="text-copper-pale/60">19002 · provincia de Guadalajara</p>
+            <a href="https://www.google.com/maps/place/Euforia+Guadalajara/data=!4m7!3m6!1s0xd43ab1d4fec63a7:0x90ba4e9d88abf895!8m2!3d40.625989!4d-3.1663619" target="_blank" rel="noopener"
+               class="inline-block mt-2 text-xs text-copper hover:text-copper-light underline underline-offset-4 decoration-copper/40">
+              Cómo llegar en Google Maps →
+            </a>
+          </div>
+          <div>
+            <p class="text-xs text-copper-pale/50 uppercase tracking-widest mb-2">Teléfono</p>
+            <a href="tel:+34642398876" class="text-copper-pale text-lg hover:text-copper transition-colors">+34 642 39 88 76</a>
+          </div>
+          <div>
+            <p class="text-xs text-copper-pale/50 uppercase tracking-widest mb-2">Noches de apertura</p>
+            <a href="https://www.google.com/maps/place/Euforia+Guadalajara/data=!4m7!3m6!1s0xd43ab1d4fec63a7:0x90ba4e9d88abf895!8m2!3d40.625989!4d-3.1663619" target="_blank" rel="noopener"
+               class="text-copper-pale/80 hover:text-copper transition-colors text-sm">
+              Consultar programación y horario en Google →
+            </a>
+          </div>
+          <div class="flex gap-3">
+            <a href="https://wa.me/34642398876?text=Hola%2C%20quer%C3%ADa%20reservar%20mesa%2Freservado%20en%20Euforia" target="_blank" rel="noopener" class="flex-1 text-center bg-copper text-ink font-semibold py-3 uppercase text-sm tracking-wider hover:bg-copper-light transition-colors">WhatsApp</a>
+            <a href="tel:+34642398876" class="flex-1 text-center border border-copper/40 text-copper py-3 uppercase text-sm tracking-wider hover:border-copper transition-colors">Llamar</a>
+          </div>
+        </div>
+        <div class="h-64 sm:h-72 md:h-96 overflow-hidden border border-copper/15">
+          <iframe src="https://www.google.com/maps?q=40.625989,-3.1663619&output=embed"
+                  width="100%" height="100%" style="border:0" allowfullscreen loading="lazy"
+                  title="Ubicación de Euforia Guadalajara en Google Maps"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-ink-800 border-t border-copper/15 py-10 sm:py-12 px-5 sm:px-6 pb-24 sm:pb-12">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center text-center md:text-left justify-between gap-6">
+      <div>
+        <p class="font-serif text-2xl text-copper italic">Euforia Guadalajara</p>
+        <p class="text-xs text-copper-pale/50 mt-1">Pub · Discoteca · Cócteles en Guadalajara</p>
+      </div>
+      <div class="flex gap-6 sm:gap-8 text-xs text-copper-pale/50 uppercase tracking-wider">
+        <a href="tel:+34642398876" class="hover:text-copper transition-colors">+34 642 39 88 76</a>
+        <a href="https://wa.me/34642398876" target="_blank" rel="noopener" class="hover:text-copper transition-colors">WhatsApp</a>
+      </div>
+    </div>
+    <div class="max-w-5xl mx-auto mt-8 pt-6 border-t border-copper/15">
+      <p class="text-xs text-copper-pale/30 text-center">© 2026 Euforia Guadalajara · Hecho por <a href="https://github.com/nulixwebsites" target="_blank" rel="noopener" class="hover:text-copper transition-colors">NulixWebsites</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      var btn = document.getElementById('menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function(){
+        var open = menu.classList.toggle('hidden') === false;
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      });
+      menu.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){
+          menu.classList.add('hidden');
+          btn.setAttribute('aria-expanded','false');
+          btn.setAttribute('aria-label','Abrir menú');
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>
